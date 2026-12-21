@@ -81,5 +81,5 @@ If the owner doesn't answer, leave `Pendiente`: it isn't a mistake. If they answ
 
 1. Check that `git diff` and `git status` show changes only in `captures/`, and nothing private.
 2. Commit only those files: `docs: add captures for YYYY-MM-DD` or `docs: add quiz for YYYY-MM-DD`.
-3. Run `git pull --rebase` and push to `main`. Never use `--force`.
+3. Run `git pull --rebase` and push to `main` without asking. Never use `--force`.
 4. If the push fails, tell the owner and include the error. Don't say it was saved until the push succeeds.

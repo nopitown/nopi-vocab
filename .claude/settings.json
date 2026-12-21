@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/hooks/no-coauthor.sh\""
+            "command": "bash \"$CLAUDE_PROJECT_DIR/hooks/commit-guard.sh\""
           }
         ]
       }

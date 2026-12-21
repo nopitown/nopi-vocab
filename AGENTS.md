@@ -13,7 +13,6 @@ English vocabulary collected by a bot, and the quizzes that make it stick. Any a
 - This repo is public. Never write the owner's name, emails, keys, private messages, or anything about their work or clients.
 - Write `unknown` when you don't know something. Never invent links, quotes or answers.
 - The owner has approved committing and pushing changes inside `captures/` straight to `main`. Don't ask for permission, and don't open branches or pull requests for them.
-- Any change outside `captures/` goes on a branch, with a pull request that only the owner merges.
+- Any change outside `captures/` goes on a branch in its own git worktree, with a pull request that only the owner merges. The main checkout stays on `main`.
 - Always rebase, never merge. Never force-push `main`.
-- Don't add an AI co-author to commits.
 - Docs and commits are in English. Captures keep their Spanish labels.
